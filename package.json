@@ -1,0 +1,26 @@
+{
+  "name": "searchstax-automation-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shubhamjaiminy/searchStax-automation-assignment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shubhamjaiminy/searchStax-automation-assignment/issues"
+  },
+  "homepage": "https://github.com/shubhamjaiminy/searchStax-automation-assignment#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.2"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3"
+  }
+}
